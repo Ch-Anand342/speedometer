@@ -1,0 +1,57 @@
+/* Write your CSS here */
+.container {
+  height: 100vh;
+  background-color: #07080c;
+  background-size: cover;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+img {
+  width: 80%;
+  background-size: cover;
+}
+
+h2 {
+  font-size: 46px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+p {
+  color: #cbd5e1;
+  font-size: 20px;
+}
+
+.btn-container {
+  display: flex;
+}
+
+.btn-accelerate {
+  width: 120px;
+  height: 50px;
+  background-color: #0b69ff;
+  border-radius: 6px;
+  color: #ffffff;
+  border-width: 0;
+  margin-right: 30px;
+}
+
+.btn-break {
+  width: 120px;
+  height: 50px;
+  background-color: transparent;
+  border: 2px solid #94a3b8;
+  color: #94a3b8;
+  border-radius: 6px;
+}
